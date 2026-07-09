@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>პატარა ქვიზი</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5f5;display:flex;justify-content:center;align-items:center;height:100vh;margin:0}
+.box{background:#fff;padding:25px;border-radius:15px;box-shadow:0 0 10px rgba(0,0,0,.2);text-align:center;width:320px}
+button{width:100%;padding:12px;margin:8px 0;border:none;border-radius:10px;background:#ff4d6d;color:#fff;font-size:16px;cursor:pointer}
+button:hover{background:#e63956}
+#result{margin-top:15px;font-size:18px;font-weight:bold;color:#ff4d6d}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>გენატრები? ❤️</h2>
+<button onclick="showAnswer()">ა) კი</button>
+<button onclick="showAnswer()">ბ) ძალიან</button>
+<button onclick="showAnswer()">გ) ორივე პასუხი სწორია</button>
+<p id="result"></p>
+</div>
+<script>
+function showAnswer(){
+document.getElementById("result").innerHTML="❤️ ვიცოდი, რომ ეს პასუხი იქნებოდა! ❤️";
+}
+</script>
+</body>
+</html>
